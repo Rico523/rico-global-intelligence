@@ -1,9 +1,7 @@
 name: Collect and deploy Rico
 on:
   workflow_dispatch:
-  # Public repository; zero-cost account conditions verified before activation.
-  schedule:
-    - cron: '17 0,12 * * *' # 09:17 / 21:17 Asia/Tokyo
+  # Scheduled collection and deployment stopped at the owner's request.
 permissions:
   contents: read
 concurrency:
